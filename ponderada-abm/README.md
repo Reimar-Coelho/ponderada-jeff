@@ -1,7 +1,7 @@
 # Ponderada: um Transformer para o abM
 
-**Nome:** (seu nome)
-**Matrícula:** (sua matrícula)
+**Nome:** Reimar Coelho Ferreira Filho
+**Matrícula:** A2025.1A.0219
 
 ## Como rodar os testes
 
